@@ -1,0 +1,14 @@
+# Arquivos ocultos do Windows
+Thumbs.db
+desktop.ini
+
+# Arquivos ocultos do macOS
+.DS_Store
+
+# Configurações pessoais do VS Code
+.vscode/
+
+# Arquivos temporários ou de backup de editores
+*.tmp
+*.bak
+*~
